@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-Style Banner System</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Simple Design System</p>
+        <h1>Мини-дизайн система и 5 рекламных баннеров в духе tbank.ru</h1>
+        <p class="hero-text">
+          В основе: тёплый жёлтый акцент, плотная графика, светлые объёмные поверхности,
+          чёрный контраст, крупный оффер и понятный CTA.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#banners">Смотреть баннеры</a>
+          <a class="button button-secondary" href="#system">Токены и компоненты</a>
+        </div>
+      </div>
+
+      <div class="hero-showcase surface-card">
+        <div class="floating-card">
+          <div class="bank-card bank-card-black">
+            <span class="bank-chip"></span>
+            <span class="bank-wave"></span>
+            <span class="bank-mark">T</span>
+            <span class="bank-label">Black</span>
+          </div>
+          <div class="coin coin-large"></div>
+          <div class="coin coin-small"></div>
+          <div class="orb"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="system">
+        <div class="section-heading">
+          <p class="eyebrow">Design Tokens</p>
+          <h2>Простая система для баннеров, лендингов и промо-блоков</h2>
+        </div>
+
+        <div class="system-grid">
+          <article class="surface-card token-card">
+            <h3>Цвета</h3>
+            <div class="swatches">
+              <div class="swatch">
+                <span class="swatch-fill swatch-brand"></span>
+                <strong>Brand Sun</strong>
+                <small>#FFD84D</small>
+              </div>
+              <div class="swatch">
+                <span class="swatch-fill swatch-ink"></span>
+                <strong>Ink</strong>
+                <small>#1C1C1C</small>
+              </div>
+              <div class="swatch">
+                <span class="swatch-fill swatch-surface"></span>
+                <strong>Surface</strong>
+                <small>#F5F4EF</small>
+              </div>
+              <div class="swatch">
+                <span class="swatch-fill swatch-muted"></span>
+                <strong>Steel</strong>
+                <small>#C9CDD6</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card token-card">
+            <h3>Типографика</h3>
+            <div class="type-specimen">
+              <p class="type-kicker">Kicker / 13</p>
+              <p class="type-display">Display 56</p>
+              <p class="type-title">Title 24</p>
+              <p class="type-body">Body 16. Короткий оффер, понятный текст и быстрый ритм чтения.</p>
+            </div>
+          </article>
+
+          <article class="surface-card token-card">
+            <h3>Компоненты</h3>
+            <div class="component-stack">
+              <div class="button-row">
+                <button class="button button-primary" type="button">Оформить</button>
+                <button class="button button-secondary" type="button">Подробнее</button>
+              </div>
+              <div class="pill-row">
+                <span class="pill pill-brand">До 5% кэшбэка</span>
+                <span class="pill pill-neutral">Бесплатная доставка</span>
+              </div>
+              <div class="mini-stat">
+                <strong>1 000 000 ₽</strong>
+                <span>кредитный лимит</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="banners">
+        <div class="section-heading">
+          <p class="eyebrow">Banner Variants</p>
+          <h2>Пять рекламных концептов</h2>
+        </div>
+
+        <div class="banner-grid">
+          <article class="banner banner-black">
+            <div class="banner-copy">
+              <span class="pill pill-brand">Флагман</span>
+              <h3>Карта с кэшбэком, которую хочется носить первой</h3>
+              <p>До 5% в выбранных категориях и бесплатная доставка по России.</p>
+              <a class="button button-primary" href="#system">Оформить Black</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="bank-card bank-card-black tilt-left">
+                <span class="bank-chip"></span>
+                <span class="bank-wave"></span>
+                <span class="bank-mark">T</span>
+                <span class="bank-label">Black</span>
+              </div>
+              <div class="coin-stack"></div>
+              <div class="heart-shape"></div>
+            </div>
+          </article>
+
+          <article class="banner banner-installment">
+            <div class="banner-copy">
+              <span class="pill pill-dark">Рассрочка</span>
+              <h3>Покупайте сейчас, распределяйте оплату потом</h3>
+              <p>До 12 месяцев без лишней бумажной рутины и с решением за пару минут.</p>
+              <a class="button button-dark" href="#system">Подключить</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="device-card">
+                <div class="device-screen">
+                  <div class="progress-bar"></div>
+                  <div class="device-grid"></div>
+                </div>
+              </div>
+              <div class="price-tag">0%</div>
+              <div class="arc arc-large"></div>
+            </div>
+          </article>
+
+          <article class="banner banner-travel">
+            <div class="banner-copy">
+              <span class="pill pill-brand">Путешествия</span>
+              <h3>Мили и комфортные поездки в одном продукте</h3>
+              <p>Копите бонусы за перелёты, отели и ежедневные траты без сложных правил.</p>
+              <a class="button button-primary" href="#system">Выбрать карту</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="bank-card bank-card-sky tilt-right">
+                <span class="bank-chip"></span>
+                <span class="bank-mark">T</span>
+                <span class="bank-label">Travel</span>
+              </div>
+              <div class="flight-path"></div>
+              <div class="plane plane-main"></div>
+              <div class="plane plane-mini"></div>
+            </div>
+          </article>
+
+          <article class="banner banner-family">
+            <div class="banner-copy">
+              <span class="pill pill-soft">Семья</span>
+              <h3>Одна экосистема для родителей, детей и общих расходов</h3>
+              <p>Отдельные карты, лимиты и уведомления, чтобы всем было спокойно и удобно.</p>
+              <a class="button button-primary" href="#system">Подключить семью</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="bank-card bank-card-cream tilt-left">
+                <span class="bank-chip"></span>
+                <span class="bank-mark">T</span>
+                <span class="bank-label">Family</span>
+              </div>
+              <div class="avatar avatar-parent"></div>
+              <div class="avatar avatar-child"></div>
+              <div class="family-ring"></div>
+            </div>
+          </article>
+
+          <article class="banner banner-invest">
+            <div class="banner-copy">
+              <span class="pill pill-dark">Инвестиции</span>
+              <h3>Деньги работают каждый день, пока вы заняты своим делом</h3>
+              <p>Портфель, аналитика и сценарии роста в визуально спокойной и уверенной подаче.</p>
+              <a class="button button-dark" href="#system">Открыть счёт</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="bank-card bank-card-darkglass tilt-right">
+                <span class="bank-chip"></span>
+                <span class="bank-mark">T</span>
+                <span class="bank-label">Invest</span>
+              </div>
+              <div class="chart-card">
+                <span class="chart-line"></span>
+                <span class="chart-dot chart-dot-a"></span>
+                <span class="chart-dot chart-dot-b"></span>
+                <span class="chart-dot chart-dot-c"></span>
+              </div>
+              <div class="ring ring-gold"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
