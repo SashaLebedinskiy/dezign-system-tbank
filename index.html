@@ -3,46 +3,184 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>T-Style Banner System</title>
+  <title>T-Bank Design System Redesign</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="page-shell">
-    <header class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Simple Design System</p>
-        <h1>Мини-дизайн система и 5 рекламных баннеров в духе tbank.ru</h1>
-        <p class="hero-text">
-          В основе: тёплый жёлтый акцент, плотная графика, светлые объёмные поверхности,
-          чёрный контраст, крупный оффер и понятный CTA.
-        </p>
+    <header class="topbar">
+      <a class="brand-lockup" href="#hero" aria-label="T-Bank redesign">
+        <span class="brand-shield">T</span>
+        <span class="brand-text">
+          <strong>T-Bank Redesign</strong>
+          <small>Research-driven static concept</small>
+        </span>
+      </a>
 
-        <div class="hero-actions">
-          <a class="button button-primary" href="#banners">Смотреть баннеры</a>
-          <a class="button button-secondary" href="#system">Токены и компоненты</a>
+      <nav class="topnav" aria-label="Основная навигация">
+        <a href="#research">Исследование</a>
+        <a href="#system">Система</a>
+        <a href="#banners">Баннеры</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Based On Official Materials</p>
+          <h1>Новая дизайн-система по реальному языку Т-Банка, а не по общему настроению</h1>
+          <p class="hero-text">
+            Редизайн опирается на официальный сайт, публичную отчётность группы,
+            продуктовые 3D-сцены, устройство карточек, экосистемную подачу и визуальные
+            паттерны мобильного приложения.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="metric-pill">
+              <strong>III кв. 2025</strong>
+              <span>последняя публичная отчётность на 17.03.2026</span>
+            </div>
+            <div class="metric-pill">
+              <strong>52,8 млн</strong>
+              <span>клиентов по данным инвесторских материалов</span>
+            </div>
+            <div class="metric-pill">
+              <strong>6,1 трлн ₽</strong>
+              <span>общий объём средств и активов клиентов</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#banners">Смотреть баннеры</a>
+            <a class="button button-secondary" href="#research">Что изменилось</a>
+          </div>
         </div>
-      </div>
 
-      <div class="hero-showcase surface-card">
-        <div class="floating-card">
-          <div class="bank-card bank-card-black">
+        <div class="hero-stage surface-card">
+          <div class="stage-floor"></div>
+          <div class="glow glow-yellow"></div>
+          <div class="glow glow-white"></div>
+
+          <div class="phone-mockup phone-hero">
+            <div class="phone-shell">
+              <div class="screen-top">
+                <span class="avatar-chip"></span>
+                <div class="screen-user">
+                  <strong>Дмитрий</strong>
+                  <span>PREMIUM</span>
+                </div>
+                <span class="gift-dot"></span>
+              </div>
+              <div class="search-bar"></div>
+              <div class="stories-row">
+                <span class="story story-orange">Выплаты</span>
+                <span class="story story-blue">Кредитка</span>
+                <span class="story story-teal">Защита</span>
+              </div>
+              <div class="app-grid">
+                <article class="app-card">
+                  <strong>Все операции</strong>
+                  <span>Трат в сентябре 28 192 ₽</span>
+                  <i class="mini-chart"></i>
+                </article>
+                <article class="app-card">
+                  <strong>Кэшбэк и бонусы</strong>
+                  <span>Три быстрых категории на месяц</span>
+                  <i class="icon-row"></i>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="bank-card bank-card-black stage-card">
             <span class="bank-chip"></span>
             <span class="bank-wave"></span>
             <span class="bank-mark">T</span>
             <span class="bank-label">Black</span>
           </div>
-          <div class="coin coin-large"></div>
-          <div class="coin coin-small"></div>
-          <div class="orb"></div>
-        </div>
-      </div>
-    </header>
 
-    <main>
+          <div class="pill-logo tpay-pill">
+            <span class="brand-shield small">T</span>
+            <strong>PAY</strong>
+          </div>
+
+          <div class="coin coin-front"></div>
+          <div class="coin coin-back"></div>
+        </div>
+      </section>
+
+      <section class="section" id="research">
+        <div class="section-heading">
+          <p class="eyebrow">Research Summary</p>
+          <h2>Что реально определяет стиль Т-Банка</h2>
+          <p class="section-text">
+            Бренд читается не через “жёлтый фон”, а через комбинацию премиальной простоты,
+            светлых сцен, продуктовых объектов, коротких выгод и интерфейсов, которые
+            выглядят как управляемая экосистема.
+          </p>
+        </div>
+
+        <div class="insights-grid">
+          <article class="surface-card insight-card">
+            <span class="insight-kicker">Компания</span>
+            <h3>Экосистема шире банка</h3>
+            <p>
+              На официальных страницах Т-Банк и T-Технологии подают бизнес как технологическую
+              экосистему: ежедневные финансы, инвестиции, платежи, лайфстайл-сервисы и решения для бизнеса.
+            </p>
+          </article>
+
+          <article class="surface-card insight-card">
+            <span class="insight-kicker">Отчётность</span>
+            <h3>Публичная опора на III квартал 2025</h3>
+            <p>
+              По инвесторским материалам последняя уже опубликованная отчётность на 17 марта 2026 года —
+              результаты по МСФО за III квартал 2025. Полные результаты за 2025 год были анонсированы на 19 марта 2026 года.
+            </p>
+          </article>
+
+          <article class="surface-card insight-card">
+            <span class="insight-kicker">Сайт</span>
+            <h3>Белые подиумы, 3D-объекты, короткие выгоды</h3>
+            <p>
+              Главная страница строится на очень светлых поверхностях, крупной типографике,
+              карточках продуктов, тактильных сценах и эмоциональных объектных метафорах вместо абстрактных иллюстраций.
+            </p>
+          </article>
+
+          <article class="surface-card insight-card">
+            <span class="insight-kicker">Приложение</span>
+            <h3>Интерфейс как конструктор живых модулей</h3>
+            <p>
+              В приложении доминируют белый фон, скруглённые блоки, поисковая строка, сториз-плитки,
+              компактные статусы и яркие микродуги цвета в быстрых сценариях.
+            </p>
+          </article>
+        </div>
+
+        <div class="report-strip">
+          <article class="report-card">
+            <span>Клиенты</span>
+            <strong>52,8 млн</strong>
+            <small>III кв. 2025, инвесторские материалы</small>
+          </article>
+          <article class="report-card">
+            <span>Средства и активы клиентов</span>
+            <strong>6,1 трлн ₽</strong>
+            <small>III кв. 2025, инвесторские материалы</small>
+          </article>
+          <article class="report-card">
+            <span>Следующий релиз</span>
+            <strong>19.03.2026</strong>
+            <small>анонс полных результатов за 2025 год</small>
+          </article>
+        </div>
+      </section>
+
       <section class="section" id="system">
         <div class="section-heading">
-          <p class="eyebrow">Design Tokens</p>
-          <h2>Простая система для баннеров, лендингов и промо-блоков</h2>
+          <p class="eyebrow">Updated System</p>
+          <h2>Новая система: чистая база, объектный маркетинг, интерфейсная экосистема</h2>
         </div>
 
         <div class="system-grid">
@@ -51,34 +189,42 @@
             <div class="swatches">
               <div class="swatch">
                 <span class="swatch-fill swatch-brand"></span>
-                <strong>Brand Sun</strong>
-                <small>#FFD84D</small>
+                <strong>T Yellow</strong>
+                <small>#FFD42A</small>
               </div>
               <div class="swatch">
                 <span class="swatch-fill swatch-ink"></span>
-                <strong>Ink</strong>
-                <small>#1C1C1C</small>
+                <strong>Graphite</strong>
+                <small>#17181A</small>
               </div>
               <div class="swatch">
-                <span class="swatch-fill swatch-surface"></span>
-                <strong>Surface</strong>
-                <small>#F5F4EF</small>
+                <span class="swatch-fill swatch-milk"></span>
+                <strong>Milk Surface</strong>
+                <small>#F5F6F8</small>
               </div>
               <div class="swatch">
-                <span class="swatch-fill swatch-muted"></span>
-                <strong>Steel</strong>
-                <small>#C9CDD6</small>
+                <span class="swatch-fill swatch-sky"></span>
+                <strong>App Accent</strong>
+                <small>#4DA6FF</small>
               </div>
             </div>
           </article>
 
           <article class="surface-card token-card">
-            <h3>Типографика</h3>
-            <div class="type-specimen">
-              <p class="type-kicker">Kicker / 13</p>
-              <p class="type-display">Display 56</p>
-              <p class="type-title">Title 24</p>
-              <p class="type-body">Body 16. Короткий оффер, понятный текст и быстрый ритм чтения.</p>
+            <h3>Принципы</h3>
+            <div class="principles-list">
+              <div class="principle-item">
+                <strong>1. Светлая сцена</strong>
+                <span>Не плоский жёлтый фон, а белые и молочные поверхности с мягким объёмом.</span>
+              </div>
+              <div class="principle-item">
+                <strong>2. Герой-продукт</strong>
+                <span>Карты, телефон, T-Pay и иконки выступают главным визуальным носителем смысла.</span>
+              </div>
+              <div class="principle-item">
+                <strong>3. Экосистема</strong>
+                <span>Каждый баннер показывает не один оффер, а связку сервиса, интерфейса и сценария.</span>
+              </div>
             </div>
           </article>
 
@@ -90,12 +236,14 @@
                 <button class="button button-secondary" type="button">Подробнее</button>
               </div>
               <div class="pill-row">
-                <span class="pill pill-brand">До 5% кэшбэка</span>
-                <span class="pill pill-neutral">Бесплатная доставка</span>
+                <span class="pill pill-brand">Кэшбэк до 5%</span>
+                <span class="pill pill-dark">T-Pay</span>
+                <span class="pill pill-soft">Для бизнеса</span>
               </div>
-              <div class="mini-stat">
-                <strong>1 000 000 ₽</strong>
-                <span>кредитный лимит</span>
+              <div class="mini-ui">
+                <span class="mini-search"></span>
+                <span class="mini-tile"></span>
+                <span class="mini-tile wide"></span>
               </div>
             </div>
           </article>
@@ -104,112 +252,132 @@
 
       <section class="section" id="banners">
         <div class="section-heading">
-          <p class="eyebrow">Banner Variants</p>
-          <h2>Пять рекламных концептов</h2>
+          <p class="eyebrow">Banner Concepts</p>
+          <h2>Пять обновлённых баннеров под продуктовую экосистему</h2>
         </div>
 
         <div class="banner-grid">
           <article class="banner banner-black">
             <div class="banner-copy">
-              <span class="pill pill-brand">Флагман</span>
-              <h3>Карта с кэшбэком, которую хочется носить первой</h3>
-              <p>До 5% в выбранных категориях и бесплатная доставка по России.</p>
+              <span class="pill pill-brand">Black</span>
+              <h3>Главная карта на каждый день с кэшбэком, рублёвой логикой и сильным визуальным героем</h3>
+              <p>Тон баннера: уверенный, простой, премиально-сдержанный. Карта и мягкие физические объекты работают вместо абстрактной графики.</p>
               <a class="button button-primary" href="#system">Оформить Black</a>
             </div>
 
             <div class="banner-scene">
-              <div class="bank-card bank-card-black tilt-left">
+              <div class="podium"></div>
+              <div class="bank-card bank-card-black tilt-left banner-card-left">
                 <span class="bank-chip"></span>
                 <span class="bank-wave"></span>
                 <span class="bank-mark">T</span>
                 <span class="bank-label">Black</span>
               </div>
-              <div class="coin-stack"></div>
               <div class="heart-shape"></div>
+              <div class="coin coin-banner-a"></div>
+              <div class="coin coin-banner-b"></div>
             </div>
           </article>
 
-          <article class="banner banner-installment">
+          <article class="banner banner-platinum">
             <div class="banner-copy">
-              <span class="pill pill-dark">Рассрочка</span>
-              <h3>Покупайте сейчас, распределяйте оплату потом</h3>
-              <p>До 12 месяцев без лишней бумажной рутины и с решением за пару минут.</p>
-              <a class="button button-dark" href="#system">Подключить</a>
+              <span class="pill pill-soft">Platinum</span>
+              <h3>Рассрочка и лимит подаются как красивый продукт, а не как сухое банковское условие</h3>
+              <p>Светлый подиум, редкая карта и объект рядом делают оффер более lifestyle, как у продуктовых экранов Т-Банка.</p>
+              <a class="button button-secondary" href="#system">Открыть Platinum</a>
             </div>
 
             <div class="banner-scene">
-              <div class="device-card">
-                <div class="device-screen">
-                  <div class="progress-bar"></div>
-                  <div class="device-grid"></div>
+              <div class="podium large"></div>
+              <div class="bank-card bank-card-art tilt-right banner-card-right">
+                <span class="bank-chip"></span>
+                <span class="bank-mark">T</span>
+                <span class="bank-label">Platinum</span>
+              </div>
+              <div class="shop-tile"></div>
+              <div class="bag-shape"></div>
+            </div>
+          </article>
+
+          <article class="banner banner-pay">
+            <div class="banner-copy">
+              <span class="pill pill-dark">T-Pay</span>
+              <h3>Сценарий оплаты через устройство и экосистемный бейдж вместо обычного “платите телефоном”</h3>
+              <p>Здесь Т-Банк читается через предметы: экран телефона, чёрный бейдж T-Pay и металлические монеты на молочном стенде.</p>
+              <a class="button button-dark" href="#system">Подключить T-Pay</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="podium"></div>
+              <div class="phone-mockup phone-pay">
+                <div class="phone-shell phone-pay-shell">
+                  <div class="wallet-card"></div>
+                  <div class="wallet-card-label">МИР</div>
                 </div>
               </div>
-              <div class="price-tag">0%</div>
-              <div class="arc arc-large"></div>
-            </div>
-          </article>
-
-          <article class="banner banner-travel">
-            <div class="banner-copy">
-              <span class="pill pill-brand">Путешествия</span>
-              <h3>Мили и комфортные поездки в одном продукте</h3>
-              <p>Копите бонусы за перелёты, отели и ежедневные траты без сложных правил.</p>
-              <a class="button button-primary" href="#system">Выбрать карту</a>
-            </div>
-
-            <div class="banner-scene">
-              <div class="bank-card bank-card-sky tilt-right">
-                <span class="bank-chip"></span>
-                <span class="bank-mark">T</span>
-                <span class="bank-label">Travel</span>
+              <div class="pill-logo pay-sign">
+                <span class="brand-shield small">T</span>
+                <strong>PAY</strong>
               </div>
-              <div class="flight-path"></div>
-              <div class="plane plane-main"></div>
-              <div class="plane plane-mini"></div>
-            </div>
-          </article>
-
-          <article class="banner banner-family">
-            <div class="banner-copy">
-              <span class="pill pill-soft">Семья</span>
-              <h3>Одна экосистема для родителей, детей и общих расходов</h3>
-              <p>Отдельные карты, лимиты и уведомления, чтобы всем было спокойно и удобно.</p>
-              <a class="button button-primary" href="#system">Подключить семью</a>
-            </div>
-
-            <div class="banner-scene">
-              <div class="bank-card bank-card-cream tilt-left">
-                <span class="bank-chip"></span>
-                <span class="bank-mark">T</span>
-                <span class="bank-label">Family</span>
-              </div>
-              <div class="avatar avatar-parent"></div>
-              <div class="avatar avatar-child"></div>
-              <div class="family-ring"></div>
+              <div class="coin coin-banner-c"></div>
+              <div class="coin coin-banner-d"></div>
             </div>
           </article>
 
           <article class="banner banner-invest">
             <div class="banner-copy">
               <span class="pill pill-dark">Инвестиции</span>
-              <h3>Деньги работают каждый день, пока вы заняты своим делом</h3>
-              <p>Портфель, аналитика и сценарии роста в визуально спокойной и уверенной подаче.</p>
+              <h3>Инвестпродукт выглядит как спокойный интерфейс принятия решений, а не как агрессивный trading-баннер</h3>
+              <p>Фокус на модульной панели, аккуратном графике, тёмной карте и золотом акценте на росте и контроле.</p>
               <a class="button button-dark" href="#system">Открыть счёт</a>
             </div>
 
             <div class="banner-scene">
-              <div class="bank-card bank-card-darkglass tilt-right">
+              <div class="dark-stage"></div>
+              <div class="bank-card bank-card-darkglass tilt-right banner-card-right">
                 <span class="bank-chip"></span>
                 <span class="bank-mark">T</span>
                 <span class="bank-label">Invest</span>
               </div>
-              <div class="chart-card">
+              <div class="chart-panel">
                 <span class="chart-line"></span>
                 <span class="chart-dot chart-dot-a"></span>
                 <span class="chart-dot chart-dot-b"></span>
                 <span class="chart-dot chart-dot-c"></span>
               </div>
-              <div class="ring ring-gold"></div>
+              <div class="growth-ring"></div>
+            </div>
+          </article>
+
+          <article class="banner banner-business">
+            <div class="banner-copy">
+              <span class="pill pill-soft">Бизнес</span>
+              <h3>Бизнес-направление подано как аккуратная операционная панель с движением денег и задач по контуру</h3>
+              <p>Вместо корпоративной тяжести здесь остаётся тот же язык Т-Банка: белый интерфейс, жёлтые маркеры и чистые бизнес-модули.</p>
+              <a class="button button-primary" href="#system">Для бизнеса</a>
+            </div>
+
+            <div class="banner-scene">
+              <div class="desk-stage"></div>
+              <div class="dashboard-card">
+                <div class="dashboard-top">
+                  <span class="dashboard-pill"></span>
+                  <span class="dashboard-pill short"></span>
+                </div>
+                <div class="dashboard-bars">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="dashboard-list">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+              <div class="briefcase-shape"></div>
+              <div class="coin coin-banner-e"></div>
             </div>
           </article>
         </div>
